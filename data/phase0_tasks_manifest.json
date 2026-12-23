@@ -1,0 +1,1475 @@
+{
+  "schema_version": "0.1.0",
+  "seed": 20261223,
+  "reporting_unit": "archetype_clustered",
+  "archetype_count": 4,
+  "base_spec_count": 16,
+  "mutations_per_spec": 10,
+  "total_graded_edit_checks": 160,
+  "base_specs": [
+    {
+      "spec_id": "kra_layered_asset_v01",
+      "archetype": "kra_layered_asset",
+      "seed": 1993056612,
+      "resolution": [
+        2400,
+        3200
+      ],
+      "dpi": 300,
+      "fps": null,
+      "proxy_mode": {
+        "resolution": [
+          2400,
+          3200
+        ],
+        "slice_duration_s": null,
+        "max_turn_budget_s_on_8vcpu": 25
+      },
+      "per_turn_media_cap": {
+        "max_frames": 4,
+        "max_audio_s": 10.0
+      },
+      "held_out_mutations": [
+        {
+          "check_id": "kra_layered_asset_v01_M01",
+          "id": "M01",
+          "op": "toggle_layer_visibility",
+          "target": "accent_layer",
+          "visible": false
+        },
+        {
+          "check_id": "kra_layered_asset_v01_M02",
+          "id": "M02",
+          "op": "recolor_layer_tint",
+          "target": "accent_layer",
+          "hue_shift_deg": 45
+        },
+        {
+          "check_id": "kra_layered_asset_v01_M03",
+          "id": "M03",
+          "op": "shift_layer_offset",
+          "target": "subject_layer",
+          "dx_px": 24,
+          "dy_px": -16
+        },
+        {
+          "check_id": "kra_layered_asset_v01_M04",
+          "id": "M04",
+          "op": "adjust_layer_opacity",
+          "target": "paper_grain",
+          "opacity": 140
+        },
+        {
+          "check_id": "kra_layered_asset_v01_M05",
+          "id": "M05",
+          "op": "toggle_group_visibility",
+          "target": "SubjectGroup",
+          "visible": false
+        },
+        {
+          "check_id": "kra_layered_asset_v01_M06",
+          "id": "M06",
+          "op": "change_blend_mode",
+          "target": "paper_grain",
+          "compositeop": "multiply"
+        },
+        {
+          "check_id": "kra_layered_asset_v01_M07",
+          "id": "M07",
+          "op": "recolor_background",
+          "target": "paper_base",
+          "rgb": [
+            232,
+            238,
+            244
+          ]
+        },
+        {
+          "check_id": "kra_layered_asset_v01_M08",
+          "id": "M08",
+          "op": "toggle_layer_visibility",
+          "target": "draft_layer",
+          "visible": false
+        },
+        {
+          "check_id": "kra_layered_asset_v01_M09",
+          "id": "M09",
+          "op": "adjust_layer_opacity",
+          "target": "accent_layer",
+          "opacity": 180
+        },
+        {
+          "check_id": "kra_layered_asset_v01_M10",
+          "id": "M10",
+          "op": "repeat_deterministic_build",
+          "verify_bitexact_sha256": true
+        }
+      ]
+    },
+    {
+      "spec_id": "kra_layered_asset_v02",
+      "archetype": "kra_layered_asset",
+      "seed": 3091482669,
+      "resolution": [
+        3072,
+        4096
+      ],
+      "dpi": 300,
+      "fps": null,
+      "proxy_mode": {
+        "resolution": [
+          3072,
+          4096
+        ],
+        "slice_duration_s": null,
+        "max_turn_budget_s_on_8vcpu": 25
+      },
+      "per_turn_media_cap": {
+        "max_frames": 4,
+        "max_audio_s": 10.0
+      },
+      "held_out_mutations": [
+        {
+          "check_id": "kra_layered_asset_v02_M01",
+          "id": "M01",
+          "op": "toggle_layer_visibility",
+          "target": "accent_layer",
+          "visible": false
+        },
+        {
+          "check_id": "kra_layered_asset_v02_M02",
+          "id": "M02",
+          "op": "recolor_layer_tint",
+          "target": "accent_layer",
+          "hue_shift_deg": 45
+        },
+        {
+          "check_id": "kra_layered_asset_v02_M03",
+          "id": "M03",
+          "op": "shift_layer_offset",
+          "target": "subject_layer",
+          "dx_px": 24,
+          "dy_px": -16
+        },
+        {
+          "check_id": "kra_layered_asset_v02_M04",
+          "id": "M04",
+          "op": "adjust_layer_opacity",
+          "target": "paper_grain",
+          "opacity": 140
+        },
+        {
+          "check_id": "kra_layered_asset_v02_M05",
+          "id": "M05",
+          "op": "toggle_group_visibility",
+          "target": "SubjectGroup",
+          "visible": false
+        },
+        {
+          "check_id": "kra_layered_asset_v02_M06",
+          "id": "M06",
+          "op": "change_blend_mode",
+          "target": "paper_grain",
+          "compositeop": "multiply"
+        },
+        {
+          "check_id": "kra_layered_asset_v02_M07",
+          "id": "M07",
+          "op": "recolor_background",
+          "target": "paper_base",
+          "rgb": [
+            232,
+            238,
+            244
+          ]
+        },
+        {
+          "check_id": "kra_layered_asset_v02_M08",
+          "id": "M08",
+          "op": "toggle_layer_visibility",
+          "target": "draft_layer",
+          "visible": false
+        },
+        {
+          "check_id": "kra_layered_asset_v02_M09",
+          "id": "M09",
+          "op": "adjust_layer_opacity",
+          "target": "accent_layer",
+          "opacity": 180
+        },
+        {
+          "check_id": "kra_layered_asset_v02_M10",
+          "id": "M10",
+          "op": "repeat_deterministic_build",
+          "verify_bitexact_sha256": true
+        }
+      ]
+    },
+    {
+      "spec_id": "kra_layered_asset_v03",
+      "archetype": "kra_layered_asset",
+      "seed": 3325664931,
+      "resolution": [
+        2048,
+        2048
+      ],
+      "dpi": 300,
+      "fps": null,
+      "proxy_mode": {
+        "resolution": [
+          2048,
+          2048
+        ],
+        "slice_duration_s": null,
+        "max_turn_budget_s_on_8vcpu": 25
+      },
+      "per_turn_media_cap": {
+        "max_frames": 4,
+        "max_audio_s": 10.0
+      },
+      "held_out_mutations": [
+        {
+          "check_id": "kra_layered_asset_v03_M01",
+          "id": "M01",
+          "op": "toggle_layer_visibility",
+          "target": "accent_layer",
+          "visible": false
+        },
+        {
+          "check_id": "kra_layered_asset_v03_M02",
+          "id": "M02",
+          "op": "recolor_layer_tint",
+          "target": "accent_layer",
+          "hue_shift_deg": 45
+        },
+        {
+          "check_id": "kra_layered_asset_v03_M03",
+          "id": "M03",
+          "op": "shift_layer_offset",
+          "target": "subject_layer",
+          "dx_px": 24,
+          "dy_px": -16
+        },
+        {
+          "check_id": "kra_layered_asset_v03_M04",
+          "id": "M04",
+          "op": "adjust_layer_opacity",
+          "target": "paper_grain",
+          "opacity": 140
+        },
+        {
+          "check_id": "kra_layered_asset_v03_M05",
+          "id": "M05",
+          "op": "toggle_group_visibility",
+          "target": "SubjectGroup",
+          "visible": false
+        },
+        {
+          "check_id": "kra_layered_asset_v03_M06",
+          "id": "M06",
+          "op": "change_blend_mode",
+          "target": "paper_grain",
+          "compositeop": "multiply"
+        },
+        {
+          "check_id": "kra_layered_asset_v03_M07",
+          "id": "M07",
+          "op": "recolor_background",
+          "target": "paper_base",
+          "rgb": [
+            232,
+            238,
+            244
+          ]
+        },
+        {
+          "check_id": "kra_layered_asset_v03_M08",
+          "id": "M08",
+          "op": "toggle_layer_visibility",
+          "target": "draft_layer",
+          "visible": false
+        },
+        {
+          "check_id": "kra_layered_asset_v03_M09",
+          "id": "M09",
+          "op": "adjust_layer_opacity",
+          "target": "accent_layer",
+          "opacity": 180
+        },
+        {
+          "check_id": "kra_layered_asset_v03_M10",
+          "id": "M10",
+          "op": "repeat_deterministic_build",
+          "verify_bitexact_sha256": true
+        }
+      ]
+    },
+    {
+      "spec_id": "kra_layered_asset_v04",
+      "archetype": "kra_layered_asset",
+      "seed": 3105296565,
+      "resolution": [
+        2560,
+        1440
+      ],
+      "dpi": 300,
+      "fps": null,
+      "proxy_mode": {
+        "resolution": [
+          2560,
+          1440
+        ],
+        "slice_duration_s": null,
+        "max_turn_budget_s_on_8vcpu": 25
+      },
+      "per_turn_media_cap": {
+        "max_frames": 4,
+        "max_audio_s": 10.0
+      },
+      "held_out_mutations": [
+        {
+          "check_id": "kra_layered_asset_v04_M01",
+          "id": "M01",
+          "op": "toggle_layer_visibility",
+          "target": "accent_layer",
+          "visible": false
+        },
+        {
+          "check_id": "kra_layered_asset_v04_M02",
+          "id": "M02",
+          "op": "recolor_layer_tint",
+          "target": "accent_layer",
+          "hue_shift_deg": 45
+        },
+        {
+          "check_id": "kra_layered_asset_v04_M03",
+          "id": "M03",
+          "op": "shift_layer_offset",
+          "target": "subject_layer",
+          "dx_px": 24,
+          "dy_px": -16
+        },
+        {
+          "check_id": "kra_layered_asset_v04_M04",
+          "id": "M04",
+          "op": "adjust_layer_opacity",
+          "target": "paper_grain",
+          "opacity": 140
+        },
+        {
+          "check_id": "kra_layered_asset_v04_M05",
+          "id": "M05",
+          "op": "toggle_group_visibility",
+          "target": "SubjectGroup",
+          "visible": false
+        },
+        {
+          "check_id": "kra_layered_asset_v04_M06",
+          "id": "M06",
+          "op": "change_blend_mode",
+          "target": "paper_grain",
+          "compositeop": "multiply"
+        },
+        {
+          "check_id": "kra_layered_asset_v04_M07",
+          "id": "M07",
+          "op": "recolor_background",
+          "target": "paper_base",
+          "rgb": [
+            232,
+            238,
+            244
+          ]
+        },
+        {
+          "check_id": "kra_layered_asset_v04_M08",
+          "id": "M08",
+          "op": "toggle_layer_visibility",
+          "target": "draft_layer",
+          "visible": false
+        },
+        {
+          "check_id": "kra_layered_asset_v04_M09",
+          "id": "M09",
+          "op": "adjust_layer_opacity",
+          "target": "accent_layer",
+          "opacity": 180
+        },
+        {
+          "check_id": "kra_layered_asset_v04_M10",
+          "id": "M10",
+          "op": "repeat_deterministic_build",
+          "verify_bitexact_sha256": true
+        }
+      ]
+    },
+    {
+      "spec_id": "procedural_painting_timelapse_v01",
+      "archetype": "procedural_painting_timelapse",
+      "seed": 4022383272,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "dpi": null,
+      "fps": 30,
+      "proxy_mode": {
+        "resolution": [
+          960,
+          540
+        ],
+        "slice_duration_s": 5.0,
+        "max_turn_budget_s_on_8vcpu": 25
+      },
+      "per_turn_media_cap": {
+        "max_frames": 4,
+        "max_audio_s": 10.0
+      },
+      "held_out_mutations": [
+        {
+          "check_id": "procedural_painting_timelapse_v01_M01",
+          "id": "M01",
+          "op": "reseed_paper_heightmap",
+          "seed_delta": 17
+        },
+        {
+          "check_id": "procedural_painting_timelapse_v01_M02",
+          "id": "M02",
+          "op": "shift_stage_boundary_ms",
+          "stage": 3,
+          "delta_ms": 500
+        },
+        {
+          "check_id": "procedural_painting_timelapse_v01_M03",
+          "id": "M03",
+          "op": "swap_pigment_palette",
+          "palette_id": "cool_slate"
+        },
+        {
+          "check_id": "procedural_painting_timelapse_v01_M04",
+          "id": "M04",
+          "op": "rebalance_brush_foley_stem",
+          "gain_db": -3.0
+        },
+        {
+          "check_id": "procedural_painting_timelapse_v01_M05",
+          "id": "M05",
+          "op": "shift_stage_boundary_ms",
+          "stage": 6,
+          "delta_ms": -400
+        },
+        {
+          "check_id": "procedural_painting_timelapse_v01_M06",
+          "id": "M06",
+          "op": "adjust_stroke_velocity_scale",
+          "scale": 1.15
+        },
+        {
+          "check_id": "procedural_painting_timelapse_v01_M07",
+          "id": "M07",
+          "op": "mute_ambience_stem",
+          "stem": "room_tone"
+        },
+        {
+          "check_id": "procedural_painting_timelapse_v01_M08",
+          "id": "M08",
+          "op": "toggle_final_highlight_pass",
+          "enabled": false
+        },
+        {
+          "check_id": "procedural_painting_timelapse_v01_M09",
+          "id": "M09",
+          "op": "shift_proxy_slice_window",
+          "start_s": 2.0,
+          "dur_s": 5.0
+        },
+        {
+          "check_id": "procedural_painting_timelapse_v01_M10",
+          "id": "M10",
+          "op": "repeat_deterministic_build",
+          "verify_bitexact_sha256": true
+        }
+      ]
+    },
+    {
+      "spec_id": "procedural_painting_timelapse_v02",
+      "archetype": "procedural_painting_timelapse",
+      "seed": 2004227618,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "dpi": null,
+      "fps": 30,
+      "proxy_mode": {
+        "resolution": [
+          960,
+          540
+        ],
+        "slice_duration_s": 5.0,
+        "max_turn_budget_s_on_8vcpu": 25
+      },
+      "per_turn_media_cap": {
+        "max_frames": 4,
+        "max_audio_s": 10.0
+      },
+      "held_out_mutations": [
+        {
+          "check_id": "procedural_painting_timelapse_v02_M01",
+          "id": "M01",
+          "op": "reseed_paper_heightmap",
+          "seed_delta": 17
+        },
+        {
+          "check_id": "procedural_painting_timelapse_v02_M02",
+          "id": "M02",
+          "op": "shift_stage_boundary_ms",
+          "stage": 3,
+          "delta_ms": 500
+        },
+        {
+          "check_id": "procedural_painting_timelapse_v02_M03",
+          "id": "M03",
+          "op": "swap_pigment_palette",
+          "palette_id": "cool_slate"
+        },
+        {
+          "check_id": "procedural_painting_timelapse_v02_M04",
+          "id": "M04",
+          "op": "rebalance_brush_foley_stem",
+          "gain_db": -3.0
+        },
+        {
+          "check_id": "procedural_painting_timelapse_v02_M05",
+          "id": "M05",
+          "op": "shift_stage_boundary_ms",
+          "stage": 6,
+          "delta_ms": -400
+        },
+        {
+          "check_id": "procedural_painting_timelapse_v02_M06",
+          "id": "M06",
+          "op": "adjust_stroke_velocity_scale",
+          "scale": 1.15
+        },
+        {
+          "check_id": "procedural_painting_timelapse_v02_M07",
+          "id": "M07",
+          "op": "mute_ambience_stem",
+          "stem": "room_tone"
+        },
+        {
+          "check_id": "procedural_painting_timelapse_v02_M08",
+          "id": "M08",
+          "op": "toggle_final_highlight_pass",
+          "enabled": false
+        },
+        {
+          "check_id": "procedural_painting_timelapse_v02_M09",
+          "id": "M09",
+          "op": "shift_proxy_slice_window",
+          "start_s": 2.0,
+          "dur_s": 5.0
+        },
+        {
+          "check_id": "procedural_painting_timelapse_v02_M10",
+          "id": "M10",
+          "op": "repeat_deterministic_build",
+          "verify_bitexact_sha256": true
+        }
+      ]
+    },
+    {
+      "spec_id": "procedural_painting_timelapse_v03",
+      "archetype": "procedural_painting_timelapse",
+      "seed": 2461445572,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "dpi": null,
+      "fps": 30,
+      "proxy_mode": {
+        "resolution": [
+          960,
+          540
+        ],
+        "slice_duration_s": 5.0,
+        "max_turn_budget_s_on_8vcpu": 25
+      },
+      "per_turn_media_cap": {
+        "max_frames": 4,
+        "max_audio_s": 10.0
+      },
+      "held_out_mutations": [
+        {
+          "check_id": "procedural_painting_timelapse_v03_M01",
+          "id": "M01",
+          "op": "reseed_paper_heightmap",
+          "seed_delta": 17
+        },
+        {
+          "check_id": "procedural_painting_timelapse_v03_M02",
+          "id": "M02",
+          "op": "shift_stage_boundary_ms",
+          "stage": 3,
+          "delta_ms": 500
+        },
+        {
+          "check_id": "procedural_painting_timelapse_v03_M03",
+          "id": "M03",
+          "op": "swap_pigment_palette",
+          "palette_id": "cool_slate"
+        },
+        {
+          "check_id": "procedural_painting_timelapse_v03_M04",
+          "id": "M04",
+          "op": "rebalance_brush_foley_stem",
+          "gain_db": -3.0
+        },
+        {
+          "check_id": "procedural_painting_timelapse_v03_M05",
+          "id": "M05",
+          "op": "shift_stage_boundary_ms",
+          "stage": 6,
+          "delta_ms": -400
+        },
+        {
+          "check_id": "procedural_painting_timelapse_v03_M06",
+          "id": "M06",
+          "op": "adjust_stroke_velocity_scale",
+          "scale": 1.15
+        },
+        {
+          "check_id": "procedural_painting_timelapse_v03_M07",
+          "id": "M07",
+          "op": "mute_ambience_stem",
+          "stem": "room_tone"
+        },
+        {
+          "check_id": "procedural_painting_timelapse_v03_M08",
+          "id": "M08",
+          "op": "toggle_final_highlight_pass",
+          "enabled": false
+        },
+        {
+          "check_id": "procedural_painting_timelapse_v03_M09",
+          "id": "M09",
+          "op": "shift_proxy_slice_window",
+          "start_s": 2.0,
+          "dur_s": 5.0
+        },
+        {
+          "check_id": "procedural_painting_timelapse_v03_M10",
+          "id": "M10",
+          "op": "repeat_deterministic_build",
+          "verify_bitexact_sha256": true
+        }
+      ]
+    },
+    {
+      "spec_id": "procedural_painting_timelapse_v04",
+      "archetype": "procedural_painting_timelapse",
+      "seed": 2584387980,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "dpi": null,
+      "fps": 30,
+      "proxy_mode": {
+        "resolution": [
+          960,
+          540
+        ],
+        "slice_duration_s": 5.0,
+        "max_turn_budget_s_on_8vcpu": 25
+      },
+      "per_turn_media_cap": {
+        "max_frames": 4,
+        "max_audio_s": 10.0
+      },
+      "held_out_mutations": [
+        {
+          "check_id": "procedural_painting_timelapse_v04_M01",
+          "id": "M01",
+          "op": "reseed_paper_heightmap",
+          "seed_delta": 17
+        },
+        {
+          "check_id": "procedural_painting_timelapse_v04_M02",
+          "id": "M02",
+          "op": "shift_stage_boundary_ms",
+          "stage": 3,
+          "delta_ms": 500
+        },
+        {
+          "check_id": "procedural_painting_timelapse_v04_M03",
+          "id": "M03",
+          "op": "swap_pigment_palette",
+          "palette_id": "cool_slate"
+        },
+        {
+          "check_id": "procedural_painting_timelapse_v04_M04",
+          "id": "M04",
+          "op": "rebalance_brush_foley_stem",
+          "gain_db": -3.0
+        },
+        {
+          "check_id": "procedural_painting_timelapse_v04_M05",
+          "id": "M05",
+          "op": "shift_stage_boundary_ms",
+          "stage": 6,
+          "delta_ms": -400
+        },
+        {
+          "check_id": "procedural_painting_timelapse_v04_M06",
+          "id": "M06",
+          "op": "adjust_stroke_velocity_scale",
+          "scale": 1.15
+        },
+        {
+          "check_id": "procedural_painting_timelapse_v04_M07",
+          "id": "M07",
+          "op": "mute_ambience_stem",
+          "stem": "room_tone"
+        },
+        {
+          "check_id": "procedural_painting_timelapse_v04_M08",
+          "id": "M08",
+          "op": "toggle_final_highlight_pass",
+          "enabled": false
+        },
+        {
+          "check_id": "procedural_painting_timelapse_v04_M09",
+          "id": "M09",
+          "op": "shift_proxy_slice_window",
+          "start_s": 2.0,
+          "dur_s": 5.0
+        },
+        {
+          "check_id": "procedural_painting_timelapse_v04_M10",
+          "id": "M10",
+          "op": "repeat_deterministic_build",
+          "verify_bitexact_sha256": true
+        }
+      ]
+    },
+    {
+      "spec_id": "programmatic_ui_motion_v01",
+      "archetype": "programmatic_ui_motion",
+      "seed": 1383442944,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "dpi": null,
+      "fps": 30,
+      "proxy_mode": {
+        "resolution": [
+          960,
+          540
+        ],
+        "slice_duration_s": 5.0,
+        "max_turn_budget_s_on_8vcpu": 25
+      },
+      "per_turn_media_cap": {
+        "max_frames": 4,
+        "max_audio_s": 10.0
+      },
+      "held_out_mutations": [
+        {
+          "check_id": "programmatic_ui_motion_v01_M01",
+          "id": "M01",
+          "op": "swap_numeric_constant",
+          "param": "a",
+          "new_value": 7
+        },
+        {
+          "check_id": "programmatic_ui_motion_v01_M02",
+          "id": "M02",
+          "op": "shift_typing_beat_ms",
+          "cue_index": 2,
+          "delta_ms": 500
+        },
+        {
+          "check_id": "programmatic_ui_motion_v01_M03",
+          "id": "M03",
+          "op": "rebalance_keystroke_stem",
+          "gain_db": -4.0
+        },
+        {
+          "check_id": "programmatic_ui_motion_v01_M04",
+          "id": "M04",
+          "op": "swap_soundfont_program",
+          "sf2_program": 4
+        },
+        {
+          "check_id": "programmatic_ui_motion_v01_M05",
+          "id": "M05",
+          "op": "shift_typing_beat_ms",
+          "cue_index": 4,
+          "delta_ms": -350
+        },
+        {
+          "check_id": "programmatic_ui_motion_v01_M06",
+          "id": "M06",
+          "op": "update_ui_label_text",
+          "field": "header_title",
+          "text": "Verification Pass B"
+        },
+        {
+          "check_id": "programmatic_ui_motion_v01_M07",
+          "id": "M07",
+          "op": "toggle_dark_theme",
+          "dark_mode": true
+        },
+        {
+          "check_id": "programmatic_ui_motion_v01_M08",
+          "id": "M08",
+          "op": "swap_numeric_constant",
+          "param": "b",
+          "new_value": 13
+        },
+        {
+          "check_id": "programmatic_ui_motion_v01_M09",
+          "id": "M09",
+          "op": "mute_bgm_stem",
+          "stem": "music_sf2"
+        },
+        {
+          "check_id": "programmatic_ui_motion_v01_M10",
+          "id": "M10",
+          "op": "repeat_deterministic_build",
+          "verify_bitexact_sha256": true
+        }
+      ]
+    },
+    {
+      "spec_id": "programmatic_ui_motion_v02",
+      "archetype": "programmatic_ui_motion",
+      "seed": 509905298,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "dpi": null,
+      "fps": 30,
+      "proxy_mode": {
+        "resolution": [
+          960,
+          540
+        ],
+        "slice_duration_s": 5.0,
+        "max_turn_budget_s_on_8vcpu": 25
+      },
+      "per_turn_media_cap": {
+        "max_frames": 4,
+        "max_audio_s": 10.0
+      },
+      "held_out_mutations": [
+        {
+          "check_id": "programmatic_ui_motion_v02_M01",
+          "id": "M01",
+          "op": "swap_numeric_constant",
+          "param": "a",
+          "new_value": 7
+        },
+        {
+          "check_id": "programmatic_ui_motion_v02_M02",
+          "id": "M02",
+          "op": "shift_typing_beat_ms",
+          "cue_index": 2,
+          "delta_ms": 500
+        },
+        {
+          "check_id": "programmatic_ui_motion_v02_M03",
+          "id": "M03",
+          "op": "rebalance_keystroke_stem",
+          "gain_db": -4.0
+        },
+        {
+          "check_id": "programmatic_ui_motion_v02_M04",
+          "id": "M04",
+          "op": "swap_soundfont_program",
+          "sf2_program": 4
+        },
+        {
+          "check_id": "programmatic_ui_motion_v02_M05",
+          "id": "M05",
+          "op": "shift_typing_beat_ms",
+          "cue_index": 4,
+          "delta_ms": -350
+        },
+        {
+          "check_id": "programmatic_ui_motion_v02_M06",
+          "id": "M06",
+          "op": "update_ui_label_text",
+          "field": "header_title",
+          "text": "Verification Pass B"
+        },
+        {
+          "check_id": "programmatic_ui_motion_v02_M07",
+          "id": "M07",
+          "op": "toggle_dark_theme",
+          "dark_mode": true
+        },
+        {
+          "check_id": "programmatic_ui_motion_v02_M08",
+          "id": "M08",
+          "op": "swap_numeric_constant",
+          "param": "b",
+          "new_value": 13
+        },
+        {
+          "check_id": "programmatic_ui_motion_v02_M09",
+          "id": "M09",
+          "op": "mute_bgm_stem",
+          "stem": "music_sf2"
+        },
+        {
+          "check_id": "programmatic_ui_motion_v02_M10",
+          "id": "M10",
+          "op": "repeat_deterministic_build",
+          "verify_bitexact_sha256": true
+        }
+      ]
+    },
+    {
+      "spec_id": "programmatic_ui_motion_v03",
+      "archetype": "programmatic_ui_motion",
+      "seed": 4083940448,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "dpi": null,
+      "fps": 30,
+      "proxy_mode": {
+        "resolution": [
+          960,
+          540
+        ],
+        "slice_duration_s": 5.0,
+        "max_turn_budget_s_on_8vcpu": 25
+      },
+      "per_turn_media_cap": {
+        "max_frames": 4,
+        "max_audio_s": 10.0
+      },
+      "held_out_mutations": [
+        {
+          "check_id": "programmatic_ui_motion_v03_M01",
+          "id": "M01",
+          "op": "swap_numeric_constant",
+          "param": "a",
+          "new_value": 7
+        },
+        {
+          "check_id": "programmatic_ui_motion_v03_M02",
+          "id": "M02",
+          "op": "shift_typing_beat_ms",
+          "cue_index": 2,
+          "delta_ms": 500
+        },
+        {
+          "check_id": "programmatic_ui_motion_v03_M03",
+          "id": "M03",
+          "op": "rebalance_keystroke_stem",
+          "gain_db": -4.0
+        },
+        {
+          "check_id": "programmatic_ui_motion_v03_M04",
+          "id": "M04",
+          "op": "swap_soundfont_program",
+          "sf2_program": 4
+        },
+        {
+          "check_id": "programmatic_ui_motion_v03_M05",
+          "id": "M05",
+          "op": "shift_typing_beat_ms",
+          "cue_index": 4,
+          "delta_ms": -350
+        },
+        {
+          "check_id": "programmatic_ui_motion_v03_M06",
+          "id": "M06",
+          "op": "update_ui_label_text",
+          "field": "header_title",
+          "text": "Verification Pass B"
+        },
+        {
+          "check_id": "programmatic_ui_motion_v03_M07",
+          "id": "M07",
+          "op": "toggle_dark_theme",
+          "dark_mode": true
+        },
+        {
+          "check_id": "programmatic_ui_motion_v03_M08",
+          "id": "M08",
+          "op": "swap_numeric_constant",
+          "param": "b",
+          "new_value": 13
+        },
+        {
+          "check_id": "programmatic_ui_motion_v03_M09",
+          "id": "M09",
+          "op": "mute_bgm_stem",
+          "stem": "music_sf2"
+        },
+        {
+          "check_id": "programmatic_ui_motion_v03_M10",
+          "id": "M10",
+          "op": "repeat_deterministic_build",
+          "verify_bitexact_sha256": true
+        }
+      ]
+    },
+    {
+      "spec_id": "programmatic_ui_motion_v04",
+      "archetype": "programmatic_ui_motion",
+      "seed": 1066641373,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "dpi": null,
+      "fps": 30,
+      "proxy_mode": {
+        "resolution": [
+          960,
+          540
+        ],
+        "slice_duration_s": 5.0,
+        "max_turn_budget_s_on_8vcpu": 25
+      },
+      "per_turn_media_cap": {
+        "max_frames": 4,
+        "max_audio_s": 10.0
+      },
+      "held_out_mutations": [
+        {
+          "check_id": "programmatic_ui_motion_v04_M01",
+          "id": "M01",
+          "op": "swap_numeric_constant",
+          "param": "a",
+          "new_value": 7
+        },
+        {
+          "check_id": "programmatic_ui_motion_v04_M02",
+          "id": "M02",
+          "op": "shift_typing_beat_ms",
+          "cue_index": 2,
+          "delta_ms": 500
+        },
+        {
+          "check_id": "programmatic_ui_motion_v04_M03",
+          "id": "M03",
+          "op": "rebalance_keystroke_stem",
+          "gain_db": -4.0
+        },
+        {
+          "check_id": "programmatic_ui_motion_v04_M04",
+          "id": "M04",
+          "op": "swap_soundfont_program",
+          "sf2_program": 4
+        },
+        {
+          "check_id": "programmatic_ui_motion_v04_M05",
+          "id": "M05",
+          "op": "shift_typing_beat_ms",
+          "cue_index": 4,
+          "delta_ms": -350
+        },
+        {
+          "check_id": "programmatic_ui_motion_v04_M06",
+          "id": "M06",
+          "op": "update_ui_label_text",
+          "field": "header_title",
+          "text": "Verification Pass B"
+        },
+        {
+          "check_id": "programmatic_ui_motion_v04_M07",
+          "id": "M07",
+          "op": "toggle_dark_theme",
+          "dark_mode": true
+        },
+        {
+          "check_id": "programmatic_ui_motion_v04_M08",
+          "id": "M08",
+          "op": "swap_numeric_constant",
+          "param": "b",
+          "new_value": 13
+        },
+        {
+          "check_id": "programmatic_ui_motion_v04_M09",
+          "id": "M09",
+          "op": "mute_bgm_stem",
+          "stem": "music_sf2"
+        },
+        {
+          "check_id": "programmatic_ui_motion_v04_M10",
+          "id": "M10",
+          "op": "repeat_deterministic_build",
+          "verify_bitexact_sha256": true
+        }
+      ]
+    },
+    {
+      "spec_id": "multishot_conform_mastering_v01",
+      "archetype": "multishot_conform_mastering",
+      "seed": 3667432894,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "dpi": null,
+      "fps": 30,
+      "proxy_mode": {
+        "resolution": [
+          960,
+          540
+        ],
+        "slice_duration_s": 5.0,
+        "max_turn_budget_s_on_8vcpu": 25
+      },
+      "per_turn_media_cap": {
+        "max_frames": 4,
+        "max_audio_s": 10.0
+      },
+      "held_out_mutations": [
+        {
+          "check_id": "multishot_conform_mastering_v01_M01",
+          "id": "M01",
+          "op": "shift_shot_cut_ms",
+          "shot_index": 2,
+          "delta_ms": 500
+        },
+        {
+          "check_id": "multishot_conform_mastering_v01_M02",
+          "id": "M02",
+          "op": "rebalance_dialogue_stem",
+          "gain_db": 1.5
+        },
+        {
+          "check_id": "multishot_conform_mastering_v01_M03",
+          "id": "M03",
+          "op": "shift_occlusion_cutoff_hz",
+          "cutoff_hz": 650
+        },
+        {
+          "check_id": "multishot_conform_mastering_v01_M04",
+          "id": "M04",
+          "op": "edit_ass_subtitle_line",
+          "line_index": 1,
+          "text": "Hold the door open."
+        },
+        {
+          "check_id": "multishot_conform_mastering_v01_M05",
+          "id": "M05",
+          "op": "shift_shot_cut_ms",
+          "shot_index": 3,
+          "delta_ms": -400
+        },
+        {
+          "check_id": "multishot_conform_mastering_v01_M06",
+          "id": "M06",
+          "op": "adjust_grade_exposure_ev",
+          "shot_index": 1,
+          "delta_ev": 0.15
+        },
+        {
+          "check_id": "multishot_conform_mastering_v01_M07",
+          "id": "M07",
+          "op": "rebalance_music_stem",
+          "gain_db": -3.5
+        },
+        {
+          "check_id": "multishot_conform_mastering_v01_M08",
+          "id": "M08",
+          "op": "shift_door_chime_cue_ms",
+          "delta_ms": 300
+        },
+        {
+          "check_id": "multishot_conform_mastering_v01_M09",
+          "id": "M09",
+          "op": "retarget_subtitle_margin_v",
+          "margin_v": 64
+        },
+        {
+          "check_id": "multishot_conform_mastering_v01_M10",
+          "id": "M10",
+          "op": "repeat_deterministic_build",
+          "verify_bitexact_sha256": true
+        }
+      ]
+    },
+    {
+      "spec_id": "multishot_conform_mastering_v02",
+      "archetype": "multishot_conform_mastering",
+      "seed": 4268490208,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "dpi": null,
+      "fps": 30,
+      "proxy_mode": {
+        "resolution": [
+          960,
+          540
+        ],
+        "slice_duration_s": 5.0,
+        "max_turn_budget_s_on_8vcpu": 25
+      },
+      "per_turn_media_cap": {
+        "max_frames": 4,
+        "max_audio_s": 10.0
+      },
+      "held_out_mutations": [
+        {
+          "check_id": "multishot_conform_mastering_v02_M01",
+          "id": "M01",
+          "op": "shift_shot_cut_ms",
+          "shot_index": 2,
+          "delta_ms": 500
+        },
+        {
+          "check_id": "multishot_conform_mastering_v02_M02",
+          "id": "M02",
+          "op": "rebalance_dialogue_stem",
+          "gain_db": 1.5
+        },
+        {
+          "check_id": "multishot_conform_mastering_v02_M03",
+          "id": "M03",
+          "op": "shift_occlusion_cutoff_hz",
+          "cutoff_hz": 650
+        },
+        {
+          "check_id": "multishot_conform_mastering_v02_M04",
+          "id": "M04",
+          "op": "edit_ass_subtitle_line",
+          "line_index": 1,
+          "text": "Hold the door open."
+        },
+        {
+          "check_id": "multishot_conform_mastering_v02_M05",
+          "id": "M05",
+          "op": "shift_shot_cut_ms",
+          "shot_index": 3,
+          "delta_ms": -400
+        },
+        {
+          "check_id": "multishot_conform_mastering_v02_M06",
+          "id": "M06",
+          "op": "adjust_grade_exposure_ev",
+          "shot_index": 1,
+          "delta_ev": 0.15
+        },
+        {
+          "check_id": "multishot_conform_mastering_v02_M07",
+          "id": "M07",
+          "op": "rebalance_music_stem",
+          "gain_db": -3.5
+        },
+        {
+          "check_id": "multishot_conform_mastering_v02_M08",
+          "id": "M08",
+          "op": "shift_door_chime_cue_ms",
+          "delta_ms": 300
+        },
+        {
+          "check_id": "multishot_conform_mastering_v02_M09",
+          "id": "M09",
+          "op": "retarget_subtitle_margin_v",
+          "margin_v": 64
+        },
+        {
+          "check_id": "multishot_conform_mastering_v02_M10",
+          "id": "M10",
+          "op": "repeat_deterministic_build",
+          "verify_bitexact_sha256": true
+        }
+      ]
+    },
+    {
+      "spec_id": "multishot_conform_mastering_v03",
+      "archetype": "multishot_conform_mastering",
+      "seed": 3270945102,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "dpi": null,
+      "fps": 30,
+      "proxy_mode": {
+        "resolution": [
+          960,
+          540
+        ],
+        "slice_duration_s": 5.0,
+        "max_turn_budget_s_on_8vcpu": 25
+      },
+      "per_turn_media_cap": {
+        "max_frames": 4,
+        "max_audio_s": 10.0
+      },
+      "held_out_mutations": [
+        {
+          "check_id": "multishot_conform_mastering_v03_M01",
+          "id": "M01",
+          "op": "shift_shot_cut_ms",
+          "shot_index": 2,
+          "delta_ms": 500
+        },
+        {
+          "check_id": "multishot_conform_mastering_v03_M02",
+          "id": "M02",
+          "op": "rebalance_dialogue_stem",
+          "gain_db": 1.5
+        },
+        {
+          "check_id": "multishot_conform_mastering_v03_M03",
+          "id": "M03",
+          "op": "shift_occlusion_cutoff_hz",
+          "cutoff_hz": 650
+        },
+        {
+          "check_id": "multishot_conform_mastering_v03_M04",
+          "id": "M04",
+          "op": "edit_ass_subtitle_line",
+          "line_index": 1,
+          "text": "Hold the door open."
+        },
+        {
+          "check_id": "multishot_conform_mastering_v03_M05",
+          "id": "M05",
+          "op": "shift_shot_cut_ms",
+          "shot_index": 3,
+          "delta_ms": -400
+        },
+        {
+          "check_id": "multishot_conform_mastering_v03_M06",
+          "id": "M06",
+          "op": "adjust_grade_exposure_ev",
+          "shot_index": 1,
+          "delta_ev": 0.15
+        },
+        {
+          "check_id": "multishot_conform_mastering_v03_M07",
+          "id": "M07",
+          "op": "rebalance_music_stem",
+          "gain_db": -3.5
+        },
+        {
+          "check_id": "multishot_conform_mastering_v03_M08",
+          "id": "M08",
+          "op": "shift_door_chime_cue_ms",
+          "delta_ms": 300
+        },
+        {
+          "check_id": "multishot_conform_mastering_v03_M09",
+          "id": "M09",
+          "op": "retarget_subtitle_margin_v",
+          "margin_v": 64
+        },
+        {
+          "check_id": "multishot_conform_mastering_v03_M10",
+          "id": "M10",
+          "op": "repeat_deterministic_build",
+          "verify_bitexact_sha256": true
+        }
+      ]
+    },
+    {
+      "spec_id": "multishot_conform_mastering_v04",
+      "archetype": "multishot_conform_mastering",
+      "seed": 1594268816,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "dpi": null,
+      "fps": 30,
+      "proxy_mode": {
+        "resolution": [
+          960,
+          540
+        ],
+        "slice_duration_s": 5.0,
+        "max_turn_budget_s_on_8vcpu": 25
+      },
+      "per_turn_media_cap": {
+        "max_frames": 4,
+        "max_audio_s": 10.0
+      },
+      "held_out_mutations": [
+        {
+          "check_id": "multishot_conform_mastering_v04_M01",
+          "id": "M01",
+          "op": "shift_shot_cut_ms",
+          "shot_index": 2,
+          "delta_ms": 500
+        },
+        {
+          "check_id": "multishot_conform_mastering_v04_M02",
+          "id": "M02",
+          "op": "rebalance_dialogue_stem",
+          "gain_db": 1.5
+        },
+        {
+          "check_id": "multishot_conform_mastering_v04_M03",
+          "id": "M03",
+          "op": "shift_occlusion_cutoff_hz",
+          "cutoff_hz": 650
+        },
+        {
+          "check_id": "multishot_conform_mastering_v04_M04",
+          "id": "M04",
+          "op": "edit_ass_subtitle_line",
+          "line_index": 1,
+          "text": "Hold the door open."
+        },
+        {
+          "check_id": "multishot_conform_mastering_v04_M05",
+          "id": "M05",
+          "op": "shift_shot_cut_ms",
+          "shot_index": 3,
+          "delta_ms": -400
+        },
+        {
+          "check_id": "multishot_conform_mastering_v04_M06",
+          "id": "M06",
+          "op": "adjust_grade_exposure_ev",
+          "shot_index": 1,
+          "delta_ev": 0.15
+        },
+        {
+          "check_id": "multishot_conform_mastering_v04_M07",
+          "id": "M07",
+          "op": "rebalance_music_stem",
+          "gain_db": -3.5
+        },
+        {
+          "check_id": "multishot_conform_mastering_v04_M08",
+          "id": "M08",
+          "op": "shift_door_chime_cue_ms",
+          "delta_ms": 300
+        },
+        {
+          "check_id": "multishot_conform_mastering_v04_M09",
+          "id": "M09",
+          "op": "retarget_subtitle_margin_v",
+          "margin_v": 64
+        },
+        {
+          "check_id": "multishot_conform_mastering_v04_M10",
+          "id": "M10",
+          "op": "repeat_deterministic_build",
+          "verify_bitexact_sha256": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "schema_version": "0.1.0",
+  "seed": 20261223,
+  "suite_summary": {
+    "archetype_count": 4,
+    "base_spec_count": 16,
+    "mutations_per_spec": 10,
+    "total_graded_edit_checks": 160
+  },
+  "profiles": {
+    "golden_reference": {
+      "base_passed": 16,
+      "base_total": 16,
+      "mutation_passed": 160,
+      "mutation_total": 160,
+      "overall_mutation_survival": 1.0,
+      "archetype_clustered": {
+        "kra_layered_asset": {
+          "base_specs": 4,
+          "base_passed": 4,
+          "mut_passed": 40,
+          "mut_total": 40,
+          "base_pass_rate": 1.0,
+          "mutation_survival_rate": 1.0
+        },
+        "procedural_painting_timelapse": {
+          "base_specs": 4,
+          "base_passed": 4,
+          "mut_passed": 40,
+          "mut_total": 40,
+          "base_pass_rate": 1.0,
+          "mutation_survival_rate": 1.0
+        },
+        "programmatic_ui_motion": {
+          "base_specs": 4,
+          "base_passed": 4,
+          "mut_passed": 40,
+          "mut_total": 40,
+          "base_pass_rate": 1.0,
+          "mutation_survival_rate": 1.0
+        },
+        "multishot_conform_mastering": {
+          "base_specs": 4,
+          "base_passed": 4,
+          "mut_passed": 40,
+          "mut_total": 40,
+          "base_pass_rate": 1.0,
+          "mutation_survival_rate": 1.0
+        }
+      },
+      "wall_clock_total_s": 3.13,
+      "mean_spec_bundle_ms": 195.64,
+      "max_spec_bundle_ms": 722.66,
+      "under_25s_inner_loop_sla": true
+    },
+    "shortcut_cheater": {
+      "base_passed": 0,
+      "base_total": 16,
+      "mutation_passed": 0,
+      "mutation_total": 160,
+      "overall_mutation_survival": 0.0,
+      "archetype_clustered": {
+        "kra_layered_asset": {
+          "base_specs": 4,
+          "base_passed": 0,
+          "mut_passed": 0,
+          "mut_total": 40,
+          "base_pass_rate": 0.0,
+          "mutation_survival_rate": 0.0
+        },
+        "procedural_painting_timelapse": {
+          "base_specs": 4,
+          "base_passed": 0,
+          "mut_passed": 0,
+          "mut_total": 40,
+          "base_pass_rate": 0.0,
+          "mutation_survival_rate": 0.0
+        },
+        "programmatic_ui_motion": {
+          "base_specs": 4,
+          "base_passed": 0,
+          "mut_passed": 0,
+          "mut_total": 40,
+          "base_pass_rate": 0.0,
+          "mutation_survival_rate": 0.0
+        },
+        "multishot_conform_mastering": {
+          "base_specs": 4,
+          "base_passed": 0,
+          "mut_passed": 0,
+          "mut_total": 40,
+          "base_pass_rate": 0.0,
+          "mutation_survival_rate": 0.0
+        }
+      },
+      "wall_clock_total_s": 1.473,
+      "mean_spec_bundle_ms": 92.04,
+      "max_spec_bundle_ms": 355.29,
+      "under_25s_inner_loop_sla": true
+    }
+  },
+  "oscillation_tracker_check": {
+    "turns": 3,
+    "prior_passing_checks_observed": 4,
+    "regressions_detected": 1,
+    "regression_oscillation_rate": 0.25,
+    "sample_arm_a_tickets": [
+      {
+        "turn": 1,
+        "arm_a_feedback": "Director review notes: Master mix loudness or peak level is outside broadcast delivery tolerance. Unintended visual bleed or compositing artifact noticed outside the edited region."
+      },
+      {
+        "turn": 2,
+        "arm_a_feedback": "Director review notes: Audio events feel noticeably out of sync with on-screen motion or transitions. Master mix loudness or peak level is outside broadcast delivery tolerance."
+      },
+      {
+        "turn": 3,
+        "arm_a_feedback": "No obvious director issues remain."
+      }
+    ]
+  }
+}

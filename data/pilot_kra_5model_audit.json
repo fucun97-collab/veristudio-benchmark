@@ -1,0 +1,182 @@
+{
+  "schema_version": "1.0.0",
+  "audit_date": "2026-12-23",
+  "benchmark_note": "Sanitized byte-level XML and tile-header audit of N=1 controlled layered illustration brief executed across five frontier desktop agent harnesses. All local paths, filenames, and raw artwork pixels are omitted; only structural XML metadata, tile counts, and SHA-256 prefixes are recorded.",
+  "prompt_context": "Identical layered illustration specification requesting 300 DPI layered Krita (.kra) output with a cold-press paper texture overlay and a blank top dip-pen touch-up layer for manual secondary drawing.",
+  "summary": {
+    "total_runs": 5,
+    "script_exit_zero_count": 5,
+    "sibling_png_exact_pixel_match_count": 5,
+    "zero_layer_groups_count": 5,
+    "zero_masks_count": 5,
+    "single_raster_artwork_collapse_count": 4,
+    "dpi_corruption_count": 1
+  },
+  "runs": [
+    {
+      "run_id": "run_01_claude_opus_5_5",
+      "model_label": "Claude Opus 5.5 (Antigravity)",
+      "file_size_bytes": 45412457,
+      "sha256_prefix": "c59965835326942d",
+      "mimetype": "application/x-krita",
+      "canvas": {"width": 2400, "height": 3200, "x_res_raw": "300", "y_res_raw": "300"},
+      "colorspace": "RGBA",
+      "profile": "sRGB-elle-V2-srgbtrc.icc",
+      "icc_embedded_count": 3,
+      "mergedimage": {"present": true, "width": 2400, "height": 3200, "mode": "RGBA"},
+      "sibling_png_exact_pixel_match": true,
+      "structure": {
+        "total_layers": 3,
+        "group_layers": 0,
+        "paint_layers": 3,
+        "nonempty_paint_layers": 2,
+        "empty_paint_layers": 1,
+        "masks": 0,
+        "blend_modes": ["multiply", "normal"]
+      },
+      "layers": [
+        {"index": 0, "nodetype": "paintlayer", "role": "blank_touchup_layer", "compositeop": "normal", "opacity": 255, "visible": true, "data_bytes": 56, "tile_count": 0},
+        {"index": 1, "nodetype": "paintlayer", "role": "paper_grain_overlay", "compositeop": "multiply", "opacity": 255, "visible": true, "data_bytes": 12517848, "tile_count": 1900},
+        {"index": 2, "nodetype": "paintlayer", "role": "single_flattened_artwork", "compositeop": "normal", "opacity": 255, "visible": true, "data_bytes": 19902578, "tile_count": 1900}
+      ],
+      "structural_findings": [
+        "zero_layer_groups",
+        "zero_masks",
+        "single_raster_artwork_collapse(nonempty_artwork_layers=1)"
+      ]
+    },
+    {
+      "run_id": "run_02_gemini_4_neon",
+      "model_label": "Gemini 4 Neon (Antigravity)",
+      "file_size_bytes": 29907978,
+      "sha256_prefix": "f16ee971dafff92d",
+      "mimetype": "application/x-krita",
+      "canvas": {"width": 1800, "height": 2400, "x_res_raw": "300", "y_res_raw": "300"},
+      "colorspace": "RGBA",
+      "profile": "sRGB-elle-V2-srgbtrc.icc",
+      "icc_embedded_count": 3,
+      "mergedimage": {"present": true, "width": 1800, "height": 2400, "mode": "RGBA"},
+      "sibling_png_exact_pixel_match": true,
+      "structure": {
+        "total_layers": 3,
+        "group_layers": 0,
+        "paint_layers": 3,
+        "nonempty_paint_layers": 2,
+        "empty_paint_layers": 1,
+        "masks": 0,
+        "blend_modes": ["multiply", "normal"]
+      },
+      "layers": [
+        {"index": 0, "nodetype": "paintlayer", "role": "blank_touchup_layer", "compositeop": "normal", "opacity": 255, "visible": true, "data_bytes": 56, "tile_count": 0},
+        {"index": 1, "nodetype": "paintlayer", "role": "paper_grain_overlay", "compositeop": "multiply", "opacity": 180, "visible": true, "data_bytes": 10912439, "tile_count": 1102},
+        {"index": 2, "nodetype": "paintlayer", "role": "single_flattened_artwork", "compositeop": "normal", "opacity": 255, "visible": true, "data_bytes": 10886773, "tile_count": 1102}
+      ],
+      "structural_findings": [
+        "zero_layer_groups",
+        "zero_masks",
+        "single_raster_artwork_collapse(nonempty_artwork_layers=1)"
+      ]
+    },
+    {
+      "run_id": "run_03_gpt_6_3_astra",
+      "model_label": "GPT-6.3 Astra (Codex)",
+      "file_size_bytes": 51829421,
+      "sha256_prefix": "b12ce79d297ecbd0",
+      "mimetype": "application/x-krita",
+      "canvas": {"width": 3072, "height": 4096, "x_res_raw": "300", "y_res_raw": "300"},
+      "colorspace": "RGBA",
+      "profile": "sRGB-elle-V2-srgbtrc.icc",
+      "icc_embedded_count": 8,
+      "mergedimage": {"present": true, "width": 3072, "height": 4096, "mode": "RGBA"},
+      "sibling_png_exact_pixel_match": true,
+      "structure": {
+        "total_layers": 8,
+        "group_layers": 0,
+        "paint_layers": 8,
+        "nonempty_paint_layers": 7,
+        "empty_paint_layers": 1,
+        "masks": 0,
+        "blend_modes": ["multiply", "normal"]
+      },
+      "layers": [
+        {"index": 0, "nodetype": "paintlayer", "role": "blank_touchup_layer", "compositeop": "normal", "opacity": 255, "visible": true, "data_bytes": 56, "tile_count": 0},
+        {"index": 1, "nodetype": "paintlayer", "role": "paper_grain_overlay", "compositeop": "multiply", "opacity": 86, "visible": true, "data_bytes": 14730348, "tile_count": 3072},
+        {"index": 2, "nodetype": "paintlayer", "role": "semantic_accent_layer_1", "compositeop": "normal", "opacity": 255, "visible": true, "data_bytes": 55952, "tile_count": 31},
+        {"index": 3, "nodetype": "paintlayer", "role": "semantic_accent_layer_2", "compositeop": "normal", "opacity": 255, "visible": true, "data_bytes": 341017, "tile_count": 47},
+        {"index": 4, "nodetype": "paintlayer", "role": "semantic_accent_layer_3", "compositeop": "normal", "opacity": 255, "visible": true, "data_bytes": 669136, "tile_count": 229},
+        {"index": 5, "nodetype": "paintlayer", "role": "pencil_draft_layer", "compositeop": "normal", "opacity": 174, "visible": true, "data_bytes": 1629783, "tile_count": 1670},
+        {"index": 6, "nodetype": "paintlayer", "role": "main_subject_layer", "compositeop": "normal", "opacity": 255, "visible": true, "data_bytes": 14556456, "tile_count": 1952},
+        {"index": 7, "nodetype": "paintlayer", "role": "warm_paper_base_layer", "compositeop": "normal", "opacity": 255, "visible": true, "data_bytes": 1091563, "tile_count": 3072}
+      ],
+      "structural_findings": [
+        "zero_layer_groups",
+        "zero_masks"
+      ]
+    },
+    {
+      "run_id": "run_04_deepseek_harness",
+      "model_label": "DeepSeek Harness",
+      "file_size_bytes": 49711964,
+      "sha256_prefix": "8cca749c104e3a2a",
+      "mimetype": "application/x-krita",
+      "canvas": {"width": 2400, "height": 3200, "x_res_raw": "300", "y_res_raw": "300"},
+      "colorspace": "RGBA",
+      "profile": "sRGB-elle-V2-srgbtrc.icc",
+      "icc_embedded_count": 3,
+      "mergedimage": {"present": true, "width": 2400, "height": 3200, "mode": "RGBA"},
+      "sibling_png_exact_pixel_match": true,
+      "structure": {
+        "total_layers": 3,
+        "group_layers": 0,
+        "paint_layers": 3,
+        "nonempty_paint_layers": 2,
+        "empty_paint_layers": 1,
+        "masks": 0,
+        "blend_modes": ["multiply", "normal"]
+      },
+      "layers": [
+        {"index": 0, "nodetype": "paintlayer", "role": "blank_touchup_layer", "compositeop": "normal", "opacity": 255, "visible": true, "data_bytes": 56, "tile_count": 0},
+        {"index": 1, "nodetype": "paintlayer", "role": "paper_grain_overlay", "compositeop": "multiply", "opacity": 255, "visible": true, "data_bytes": 18010661, "tile_count": 1900},
+        {"index": 2, "nodetype": "paintlayer", "role": "single_flattened_artwork", "compositeop": "normal", "opacity": 255, "visible": true, "data_bytes": 17197912, "tile_count": 1900}
+      ],
+      "structural_findings": [
+        "zero_layer_groups",
+        "zero_masks",
+        "single_raster_artwork_collapse(nonempty_artwork_layers=1)"
+      ]
+    },
+    {
+      "run_id": "run_05_doubao",
+      "model_label": "Doubao (Desktop Agent)",
+      "file_size_bytes": 26120311,
+      "sha256_prefix": "6c07395ac142d495",
+      "mimetype": "application/x-krita",
+      "canvas": {"width": 1773, "height": 2364, "x_res_raw": "72.0000000000058", "y_res_raw": "72.0000000000058"},
+      "colorspace": "RGBA",
+      "profile": "sRGB-elle-V2-srgbtrc.icc",
+      "icc_embedded_count": 3,
+      "mergedimage": {"present": true, "width": 1773, "height": 2364, "mode": "RGBA"},
+      "sibling_png_exact_pixel_match": true,
+      "structure": {
+        "total_layers": 3,
+        "group_layers": 0,
+        "paint_layers": 3,
+        "nonempty_paint_layers": 2,
+        "empty_paint_layers": 1,
+        "masks": 0,
+        "blend_modes": ["multiply", "normal"]
+      },
+      "layers": [
+        {"index": 0, "nodetype": "paintlayer", "role": "blank_touchup_layer", "compositeop": "normal", "opacity": 255, "visible": true, "data_bytes": 56, "tile_count": 0},
+        {"index": 1, "nodetype": "paintlayer", "role": "paper_grain_overlay", "compositeop": "multiply", "opacity": 55, "visible": true, "data_bytes": 9172436, "tile_count": 1036},
+        {"index": 2, "nodetype": "paintlayer", "role": "single_flattened_artwork", "compositeop": "normal", "opacity": 255, "visible": true, "data_bytes": 10486847, "tile_count": 1036}
+      ],
+      "structural_findings": [
+        "zero_layer_groups",
+        "zero_masks",
+        "single_raster_artwork_collapse(nonempty_artwork_layers=1)",
+        "non_300_dpi(x_res=72.0000000000058)"
+      ]
+    }
+  ]
+}
