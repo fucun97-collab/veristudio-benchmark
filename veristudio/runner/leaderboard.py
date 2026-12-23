@@ -115,7 +115,16 @@ def score_submissions_dir(
             "tasks": task_results,
         })
 
-    leaderboard_rows.sort(key=lambda r: (-r["full_pass"], -r["part1_structure_pass"], r["model"]))
+    leaderboard_rows.sort(
+        key=lambda r: (
+            -r["full_pass"],
+            -((r["part1_structure_pass"] or 0) + (r["part2_parity_pass"] or 0) + (r["part3_toggle_pass"] or 0)),
+            -(r["part2_parity_pass"] or 0),
+            -(r["part3_toggle_pass"] or 0),
+            -(r["part1_structure_pass"] or 0),
+            r["model"],
+        )
+    )
     return {
         "schema_version": "0.1.0",
         "headless_krita_enabled": run_headless_export,
