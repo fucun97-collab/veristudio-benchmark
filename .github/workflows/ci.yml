@@ -1,0 +1,39 @@
+name: VeriStudio CI (Python Oracles + CPU-Only Linux Docker)
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  unit-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install FFmpeg and Python dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends ffmpeg
+          pip install --no-cache-dir -r requirements.txt
+          pip install --no-cache-dir --no-deps -e .
+      - name: Run deterministic oracle unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Run structure smoke test and 16x10 calibration
+        run: |
+          veristudio run-smoke --no-headless
+          veristudio calibrate
+
+  docker-headless-krita:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build CPU-only Linux Docker image
+        run: docker build -t veristudio-benchmark:ci .
+      - name: Check compressed image size and run live headless Krita + FFmpeg smoke test
+        run: |
+          docker images veristudio-benchmark:ci
+          docker run --rm veristudio-benchmark:ci
