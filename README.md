@@ -29,6 +29,20 @@ Full sanitized JSON telemetry (zero PII, zero local paths, zero copyrighted artw
 
 ---
 
+## Real Blind 3-Tier Evaluation on the 5-Task `.kra` Suite (`T01`–`T05`)
+
+To validate VeriStudio's discriminating power on real autonomous coding agents (with strict blind isolation—subjects wrote standalone Python generators from scratch without reading any VeriStudio oracle or fixture code), we evaluated three distinct model tiers (`model_pro`, `model_flash`, `model_flash_lite`) across all 5 standard prompts (`prompts/kra_eval_5_tasks.md`) and graded all 15 outputs live with **Krita 5.3.5** via `veristudio score-submissions`:
+
+| Rank | Model Tier (Blind Eval) | Full 3-Part Pass | Part 1 (XML/Tiles/Spec) | Part 2 (Live Krita `<= 1 LSB`) | Part 3 (Toggle Mutation) | Observed Failure Mode |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| 1 | `model_pro` | **0/5** (0%) | 0/5 | **5/5** (`0–1 LSB`) | **5/5** | Exact Krita 8-bit composite math & multi-group trees, but wrote `application/x-kra` instead of official `application/x-krita` in ZIP `mimetype` |
+| 2 | `model_flash` | **0/5** (0%) | **5/5** | 0/5 (`230–255 LSB`) | **5/5** | **Silent binary failure:** passed 100% of XML/tile header checks while breaking Krita render parity by `230–255 LSB` |
+| 3 | `model_flash_lite` | **0/5** (0%) | 0/5 | 0/5 (export fail) | 0/5 | Format hallucination: invented `.png` layer filenames and float `opacity="1.0"` while reporting success |
+
+Full machine-readable grading output is stored in [`data/blind_3tier_5task_leaderboard.json`](data/blind_3tier_5task_leaderboard.json) and [`data/blind_3tier_5task_leaderboard.md`](data/blind_3tier_5task_leaderboard.md). Crucially, an XML-only linter would have falsely scored `model_flash` at `5/5 (100%)` despite `230–255 LSB` visual corruption—demonstrating why Part 2 (live headless Krita re-export) is essential.
+
+---
+
 ## What Is Included in v0.1.0 (Phase-0 Core)
 
 1. **3-Part Anti-Flattening `.kra` Oracle (`veristudio/oracles/kra_oracle.py`)**:
@@ -59,7 +73,7 @@ Full sanitized JSON telemetry (zero PII, zero local paths, zero copyrighted artw
 pip install -r requirements.txt
 pip install --no-deps -e .
 
-# Run full unit + live Krita/FFmpeg + 16x10 calibration + leaderboard suite (16 tests)
+# Run full unit + live Krita/FFmpeg + 16x10 calibration + leaderboard suite (17 tests)
 python -m unittest discover -s tests -v
 
 # Run clean-room smoke test (compliant layered .kra vs. flattened 72.0000000000058 DPI cheat)
