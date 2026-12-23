@@ -87,5 +87,24 @@ class TestKraOracle(unittest.TestCase):
             self.assertGreater(res_bad["part2_composite_parity"]["max_per_channel_diff_lsb"], 100)
 
 
+    def test_malformed_float_opacity_fails_gracefully_without_crashing(self) -> None:
+        import zipfile
+        with tempfile.TemporaryDirectory() as tmpdir:
+            p = Path(tmpdir) / "bad_opacity.kra"
+            xml = (
+                '<?xml version="1.0" encoding="UTF-8"?>'
+                '<DOC xmlns="http://www.calligra.org/DTD/krita">'
+                '<IMAGE width="256" height="256" x-res="300" y-res="300" colorspacename="RGBA" profile="sRGB">'
+                '<layers><layer name="L" filename="layer0" nodetype="paintlayer" opacity="1.0" visible="1"/></layers>'
+                '</IMAGE></DOC>'
+            )
+            with zipfile.ZipFile(p, "w") as z:
+                z.writestr("mimetype", b"application/x-krita")
+                z.writestr("maindoc.xml", xml.encode("utf-8"))
+            res = audit_kra_structure(p, self.spec)
+            self.assertFalse(res["passed"])
+            self.assertIn("non-integer opacity='1.0'", " | ".join(res["errors"]))
+
+
 if __name__ == "__main__":
     unittest.main()
