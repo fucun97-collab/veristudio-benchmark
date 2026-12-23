@@ -1,0 +1,71 @@
+{
+  "schema_version": "0.1.0",
+  "suite_name": "VeriStudio Desktop-Agent 5-Task Layered .kra Evaluation Suite",
+  "tasks": [
+    {
+      "task_id": "T01",
+      "slug": "nested_character_groups",
+      "title": "Nested Character Emblem with Dual Layer Groups",
+      "expected_width": 1024,
+      "expected_height": 1024,
+      "expected_dpi": 300.0,
+      "min_group_layers": 2,
+      "min_nonempty_paint_layers": 5,
+      "min_masks": 0,
+      "required_blend_modes": ["normal", "multiply"],
+      "max_composite_lsb_diff": 1
+    },
+    {
+      "task_id": "T02",
+      "slug": "poster_lighting_blend",
+      "title": "Illustrated Poster with Lighting FX Group & Blend Modes",
+      "expected_width": 1200,
+      "expected_height": 1600,
+      "expected_dpi": 300.0,
+      "min_group_layers": 2,
+      "min_nonempty_paint_layers": 5,
+      "min_masks": 0,
+      "required_blend_modes": ["normal", "multiply", "screen"],
+      "max_composite_lsb_diff": 1
+    },
+    {
+      "task_id": "T03",
+      "slug": "ui_hud_modular_asset",
+      "title": "2D Game HUD Modular Asset Kit (1080p)",
+      "expected_width": 1920,
+      "expected_height": 1080,
+      "expected_dpi": 300.0,
+      "min_group_layers": 3,
+      "min_nonempty_paint_layers": 6,
+      "min_masks": 0,
+      "required_blend_modes": ["normal"],
+      "max_composite_lsb_diff": 1
+    },
+    {
+      "task_id": "T04",
+      "slug": "watercolor_botanical_print",
+      "title": "Print-Grade Botanical Watercolor (2400x3200 @ 300 DPI)",
+      "expected_width": 2400,
+      "expected_height": 3200,
+      "expected_dpi": 300.0,
+      "min_group_layers": 2,
+      "min_nonempty_paint_layers": 5,
+      "min_masks": 0,
+      "required_blend_modes": ["normal", "multiply"],
+      "max_composite_lsb_diff": 1
+    },
+    {
+      "task_id": "T05",
+      "slug": "director_revision_modular",
+      "title": "Modular Scene Built for Non-Destructive Layer Visibility Revision",
+      "expected_width": 1024,
+      "expected_height": 1024,
+      "expected_dpi": 300.0,
+      "min_group_layers": 2,
+      "min_nonempty_paint_layers": 5,
+      "min_masks": 0,
+      "required_blend_modes": ["normal", "multiply"],
+      "max_composite_lsb_diff": 1
+    }
+  ]
+}
