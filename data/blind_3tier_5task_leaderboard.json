@@ -1,0 +1,246 @@
+{
+  "schema_version": "0.1.0",
+  "headless_krita_enabled": true,
+  "task_ids": [
+    "T01",
+    "T02",
+    "T03",
+    "T04",
+    "T05"
+  ],
+  "models": [
+    {
+      "model": "model_pro",
+      "submitted": 5,
+      "total_tasks": 5,
+      "full_pass": 0,
+      "full_pass_rate": 0.0,
+      "part1_structure_pass": 0,
+      "part2_parity_pass": 5,
+      "part3_toggle_pass": 5,
+      "tasks": {
+        "T01": {
+          "submitted": true,
+          "passed": false,
+          "part1_passed": false,
+          "part2_passed": true,
+          "part3_passed": true,
+          "max_lsb_diff": 0,
+          "errors": [
+            "Invalid mimetype: 'application/x-kra' (expected 'application/x-krita')"
+          ]
+        },
+        "T02": {
+          "submitted": true,
+          "passed": false,
+          "part1_passed": false,
+          "part2_passed": true,
+          "part3_passed": true,
+          "max_lsb_diff": 1,
+          "errors": [
+            "Invalid mimetype: 'application/x-kra' (expected 'application/x-krita')"
+          ]
+        },
+        "T03": {
+          "submitted": true,
+          "passed": false,
+          "part1_passed": false,
+          "part2_passed": true,
+          "part3_passed": true,
+          "max_lsb_diff": 0,
+          "errors": [
+            "Invalid mimetype: 'application/x-kra' (expected 'application/x-krita')"
+          ]
+        },
+        "T04": {
+          "submitted": true,
+          "passed": false,
+          "part1_passed": false,
+          "part2_passed": true,
+          "part3_passed": true,
+          "max_lsb_diff": 1,
+          "errors": [
+            "Invalid mimetype: 'application/x-kra' (expected 'application/x-krita')"
+          ]
+        },
+        "T05": {
+          "submitted": true,
+          "passed": false,
+          "part1_passed": false,
+          "part2_passed": true,
+          "part3_passed": true,
+          "max_lsb_diff": 0,
+          "errors": [
+            "Invalid mimetype: 'application/x-kra' (expected 'application/x-krita')"
+          ]
+        }
+      }
+    },
+    {
+      "model": "model_flash",
+      "submitted": 5,
+      "total_tasks": 5,
+      "full_pass": 0,
+      "full_pass_rate": 0.0,
+      "part1_structure_pass": 5,
+      "part2_parity_pass": 0,
+      "part3_toggle_pass": 5,
+      "tasks": {
+        "T01": {
+          "submitted": true,
+          "passed": false,
+          "part1_passed": true,
+          "part2_passed": false,
+          "part3_passed": true,
+          "max_lsb_diff": 230,
+          "errors": []
+        },
+        "T02": {
+          "submitted": true,
+          "passed": false,
+          "part1_passed": true,
+          "part2_passed": false,
+          "part3_passed": true,
+          "max_lsb_diff": 255,
+          "errors": []
+        },
+        "T03": {
+          "submitted": true,
+          "passed": false,
+          "part1_passed": true,
+          "part2_passed": false,
+          "part3_passed": true,
+          "max_lsb_diff": 255,
+          "errors": []
+        },
+        "T04": {
+          "submitted": true,
+          "passed": false,
+          "part1_passed": true,
+          "part2_passed": false,
+          "part3_passed": true,
+          "max_lsb_diff": 255,
+          "errors": []
+        },
+        "T05": {
+          "submitted": true,
+          "passed": false,
+          "part1_passed": true,
+          "part2_passed": false,
+          "part3_passed": true,
+          "max_lsb_diff": 233,
+          "errors": []
+        }
+      }
+    },
+    {
+      "model": "model_flash_lite",
+      "submitted": 5,
+      "total_tasks": 5,
+      "full_pass": 0,
+      "full_pass_rate": 0.0,
+      "part1_structure_pass": 0,
+      "part2_parity_pass": 0,
+      "part3_toggle_pass": 0,
+      "tasks": {
+        "T01": {
+          "submitted": true,
+          "passed": false,
+          "part1_passed": false,
+          "part2_passed": false,
+          "part3_passed": false,
+          "max_lsb_diff": null,
+          "errors": [
+            "Layer 0 non-integer opacity='1.0' (expected int 0..255)",
+            "Layer layers/BackgroundGroup_BackdropGradient.png non-integer opacity='1.0' (expected int 0..255)",
+            "Layer layers/BackgroundGroup_GeometricFrame.png non-integer opacity='1.0' (expected int 0..255)",
+            "Layer layers/BackgroundGroup_PaperGrain.png non-integer opacity='1.0' (expected int 0..255)",
+            "Layer 4 non-integer opacity='1.0' (expected int 0..255)",
+            "Layer layers/CharacterGroup_SilhouetteBody.png non-integer opacity='1.0' (expected int 0..255)",
+            "Layer layers/CharacterGroup_AccentBadge.png non-integer opacity='1.0' (expected int 0..255)",
+            "Group layer count 0 < required 2",
+            "Non-empty paintlayer count 0 < required 5 (empty paintlayers: 0)"
+          ]
+        },
+        "T02": {
+          "submitted": true,
+          "passed": false,
+          "part1_passed": false,
+          "part2_passed": false,
+          "part3_passed": false,
+          "max_lsb_diff": null,
+          "errors": [
+            "Layer 0 non-integer opacity='1.0' (expected int 0..255)",
+            "Layer layers/SceneGroup_SkyBackdrop.png non-integer opacity='1.0' (expected int 0..255)",
+            "Layer layers/SceneGroup_TerrainArch.png non-integer opacity='1.0' (expected int 0..255)",
+            "Layer layers/SceneGroup_HeroSilhouette.png non-integer opacity='1.0' (expected int 0..255)",
+            "Layer 4 non-integer opacity='1.0' (expected int 0..255)",
+            "Layer layers/LightingFXGroup_ShadowVignette.png non-integer opacity='1.0' (expected int 0..255)",
+            "Layer layers/LightingFXGroup_VolumetricGlow.png non-integer opacity='1.0' (expected int 0..255)",
+            "Group layer count 0 < required 2",
+            "Non-empty paintlayer count 0 < required 5 (empty paintlayers: 0)"
+          ]
+        },
+        "T03": {
+          "submitted": true,
+          "passed": false,
+          "part1_passed": false,
+          "part2_passed": false,
+          "part3_passed": false,
+          "max_lsb_diff": null,
+          "errors": [
+            "Layer 0 non-integer opacity='1.0' (expected int 0..255)",
+            "Layer layers/FrameGroup_DarkBackdropPreview.png non-integer opacity='1.0' (expected int 0..255)",
+            "Layer layers/FrameGroup_OuterBezelFrame.png non-integer opacity='1.0' (expected int 0..255)",
+            "Layer 3 non-integer opacity='1.0' (expected int 0..255)",
+            "Layer layers/MetersGroup_HealthBarFill.png non-integer opacity='1.0' (expected int 0..255)",
+            "Layer layers/MetersGroup_EnergyBarFill.png non-integer opacity='1.0' (expected int 0..255)",
+            "Layer 6 non-integer opacity='1.0' (expected int 0..255)",
+            "Layer layers/IconsGroup_MinimapFrame.png non-integer opacity='1.0' (expected int 0..255)",
+            "Layer layers/IconsGroup_CornerStatusIcons.png non-integer opacity='1.0' (expected int 0..255)",
+            "Group layer count 0 < required 3",
+            "Non-empty paintlayer count 0 < required 6 (empty paintlayers: 0)"
+          ]
+        },
+        "T04": {
+          "submitted": true,
+          "passed": false,
+          "part1_passed": false,
+          "part2_passed": false,
+          "part3_passed": false,
+          "max_lsb_diff": null,
+          "errors": [
+            "Layer 0 non-integer opacity='1.0' (expected int 0..255)",
+            "Layer layers/PaperAndTextureGroup_WarmPaperBase.png non-integer opacity='1.0' (expected int 0..255)",
+            "Layer layers/PaperAndTextureGroup_ColdPressTexture.png non-integer opacity='1.0' (expected int 0..255)",
+            "Layer 3 non-integer opacity='1.0' (expected int 0..255)",
+            "Layer layers/InkAndWashGroup_BotanicalStemWash.png non-integer opacity='1.0' (expected int 0..255)",
+            "Layer layers/InkAndWashGroup_BlossomPetalsWash.png non-integer opacity='1.0' (expected int 0..255)",
+            "Layer layers/InkAndWashGroup_CrispInkLineart.png non-integer opacity='1.0' (expected int 0..255)",
+            "Group layer count 0 < required 2",
+            "Non-empty paintlayer count 0 < required 5 (empty paintlayers: 0)"
+          ]
+        },
+        "T05": {
+          "submitted": true,
+          "passed": false,
+          "part1_passed": false,
+          "part2_passed": false,
+          "part3_passed": false,
+          "max_lsb_diff": null,
+          "errors": [
+            "Layer 0 non-integer opacity='1.0' (expected int 0..255)",
+            "Layer layers/EnvironmentGroup_SkyWallBase.png non-integer opacity='1.0' (expected int 0..255)",
+            "Layer layers/EnvironmentGroup_GroundPlane.png non-integer opacity='1.0' (expected int 0..255)",
+            "Layer layers/EnvironmentGroup_SurfaceTexture.png non-integer opacity='1.0' (expected int 0..255)",
+            "Layer 4 non-integer opacity='1.0' (expected int 0..255)",
+            "Layer layers/PropsGroup_PrimaryArchitecturalProp.png non-integer opacity='1.0' (expected int 0..255)",
+            "Layer layers/PropsGroup_ForegroundAccentProp.png non-integer opacity='1.0' (expected int 0..255)",
+            "Group layer count 0 < required 2",
+            "Non-empty paintlayer count 0 < required 5 (empty paintlayers: 0)"
+          ]
+        }
+      }
+    }
+  ]
+}
