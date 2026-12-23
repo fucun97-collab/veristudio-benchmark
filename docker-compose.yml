@@ -1,0 +1,12 @@
+services:
+  veristudio-eval:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: veristudio-benchmark:phase0-cpu
+    cpus: 8.0
+    mem_limit: 8g
+    environment:
+      - QT_QPA_PLATFORM=xcb
+      - VERISTUDIO_PROXY_MODE=1
+    command: ["sh", "-c", "python -m unittest discover -s tests -v && veristudio run-smoke"]
