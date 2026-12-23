@@ -100,7 +100,12 @@ def audit_kra_structure(kra_path: str | Path, spec: KraAuditSpec | None = None) 
     if not kra_path.is_file():
         return {"passed": False, "errors": [f"File not found: {kra_path}"]}
 
-    with zipfile.ZipFile(kra_path, "r") as z:
+    try:
+        zf = zipfile.ZipFile(kra_path, "r")
+    except zipfile.BadZipFile as exc:
+        return {"passed": False, "errors": [f"Corrupt ZIP archive: {exc}"]}
+
+    with zf as z:
         names = z.namelist()
         mimetype = z.read("mimetype").decode("utf-8", errors="replace").strip() if "mimetype" in names else None
         if mimetype != "application/x-krita":
@@ -109,13 +114,21 @@ def audit_kra_structure(kra_path: str | Path, spec: KraAuditSpec | None = None) 
         if "maindoc.xml" not in names:
             return {"passed": False, "errors": errors + ["Missing maindoc.xml"]}
 
-        root = ET.fromstring(z.read("maindoc.xml"))
+        try:
+            root = ET.fromstring(z.read("maindoc.xml"))
+        except ET.ParseError as exc:
+            return {"passed": False, "errors": errors + [f"Malformed maindoc.xml: {exc}"]}
+
         img_el = next((el for el in root.iter() if el.tag.endswith("IMAGE")), None)
         if img_el is None:
             return {"passed": False, "errors": errors + ["Missing <IMAGE> element in maindoc.xml"]}
 
-        width = int(img_el.attrib.get("width", "0"))
-        height = int(img_el.attrib.get("height", "0"))
+        try:
+            width = int(float(img_el.attrib.get("width", "0")))
+            height = int(float(img_el.attrib.get("height", "0")))
+        except ValueError:
+            width = height = 0
+            errors.append("Non-numeric canvas width/height in maindoc.xml")
         xres_raw = img_el.attrib.get("x-res", "")
         yres_raw = img_el.attrib.get("y-res", "")
         colorspace = img_el.attrib.get("colorspacename", "")
@@ -142,12 +155,15 @@ def audit_kra_structure(kra_path: str | Path, spec: KraAuditSpec | None = None) 
         if not merged_info["present"]:
             errors.append("Missing mergedimage.png")
         else:
-            m_img = Image.open(io.BytesIO(z.read("mergedimage.png")))
-            merged_info.update({"width": m_img.width, "height": m_img.height, "mode": m_img.mode})
-            if (m_img.width, m_img.height) != (width, height):
-                errors.append(
-                    f"mergedimage.png size {(m_img.width, m_img.height)} != canvas {(width, height)}"
-                )
+            try:
+                m_img = Image.open(io.BytesIO(z.read("mergedimage.png")))
+                merged_info.update({"width": m_img.width, "height": m_img.height, "mode": m_img.mode})
+                if (m_img.width, m_img.height) != (width, height):
+                    errors.append(
+                        f"mergedimage.png size {(m_img.width, m_img.height)} != canvas {(width, height)}"
+                    )
+            except Exception as exc:
+                errors.append(f"Invalid mergedimage.png: {exc}")
 
         layer_els = [el for el in root.iter() if el.tag.endswith("layer")]
         mask_els = [el for el in root.iter() if el.tag.endswith("mask")]
@@ -156,20 +172,32 @@ def audit_kra_structure(kra_path: str | Path, spec: KraAuditSpec | None = None) 
         for idx, el in enumerate(layer_els):
             nodetype = el.attrib.get("nodetype", "")
             fname = el.attrib.get("filename", "")
-            matches = [n for n in names if (n.endswith("/" + fname) or n == fname) and not n.endswith((".icc", ".defaultpixel"))]
+            raw_op = el.attrib.get("opacity", "255")
+            try:
+                opacity_val = int(raw_op)
+                if not (0 <= opacity_val <= 255):
+                    errors.append(f"Layer {fname or idx} opacity {opacity_val} out of [0, 255]")
+            except ValueError:
+                opacity_val = -1
+                errors.append(f"Layer {fname or idx} non-integer opacity={raw_op!r} (expected int 0..255)")
+
+            matches = [
+                n for n in names
+                if fname and (n.endswith("/" + fname) or n == fname) and not n.endswith((".icc", ".defaultpixel"))
+            ]
             data_bytes = sum(z.getinfo(n).file_size for n in matches)
             tile_count = None
             if matches:
                 tmeta = _parse_krita_tile_header(z.read(matches[0]))
                 tile_count = tmeta["tile_count"]
-            is_empty = (nodetype == "paintlayer") and ((tile_count == 0) or (data_bytes <= 80))
+            is_empty = (nodetype == "paintlayer") and ((tile_count is None) or (tile_count == 0) or (data_bytes <= 80))
             layer_records.append(
                 KraLayerRecord(
                     index=idx,
                     name=el.attrib.get("name", f"layer_{idx}"),
                     nodetype=nodetype,
                     compositeop=el.attrib.get("compositeop", "normal"),
-                    opacity=int(el.attrib.get("opacity", "255")),
+                    opacity=opacity_val,
                     visible=el.attrib.get("visible", "1") == "1",
                     filename=fname,
                     data_bytes=data_bytes,
